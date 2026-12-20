@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 136" width="1200" height="136" role="img" aria-label="AirSign Footer">
+  <defs>
+    <linearGradient id="ftrBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#111C2E"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="ftrLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#55C8FF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#55C8FF" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#36D99A" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#36D99A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="132" rx="18" fill="url(#ftrBg)" stroke="#243A59" stroke-width="1.5"/>
+  <rect x="100" y="2" width="1000" height="2.5" rx="1.25" fill="url(#ftrLine)"/>
+
+  <!-- Compact Shutter Frame Mark -->
+  <g transform="translate(52, 42) scale(0.203125)">
+    <path fill="#F2F6FC" d="M 76 28 H 184 A 14 14 0 0 1 184 56 H 76 A 20 20 0 0 0 56 76 V 184 A 14 14 0 0 1 28 184 V 76 A 48 48 0 0 1 76 28 Z"/>
+    <path fill="#55C8FF" d="M 228 107.8 V 180 A 48 48 0 0 1 180 228 H 107.8 A 14 14 0 0 1 97.9 204.1 L 204.1 97.9 A 14 14 0 0 1 228 107.8 Z"/>
+    <path fill="#55C8FF" d="M 112 86 A 26 26 0 1 1 112 138 A 26 26 0 1 1 112 86 Z"/>
+  </g>
+
+  <g font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+    <text x="122" y="64" fill="#F2F6FC" font-size="22" font-weight="700">AirSign</text>
+    <text x="208" y="63" fill="#55C8FF" font-size="14" font-weight="600">· Privacy by Design</text>
+    <text x="122" y="92" fill="#93A4BA" font-size="13.5">
+      Local CPU MediaPipe Inference  •  Zero Frame Storage  •  Zero Cloud Uploads  •  Python + OpenCV + PySide6
+    </text>
+
+    <text x="1148" y="64" fill="#36D99A" font-size="14" font-weight="700" text-anchor="end">v2.0.0 (Recommended)  |  v1.0.0</text>
+    <text x="1148" y="92" fill="#657994" font-size="13" text-anchor="end">Copyright © 2026 AirSign</text>
+  </g>
+</svg>

@@ -4,7 +4,11 @@
      ═══════════════════════════════════════════════════════════════════════════ -->
 <div align="center">
 
-<img src="assets/media/airsign-hero-banner.gif" alt="AirSign 2.0 — Animated Shutter Frame Hero Banner" width="820" />
+<img src="assets/brand/airsign-readme-header.svg" alt="AirSign 2.0 — AI Webcam Privacy & Anti-Shoulder-Surfing Shield Header" width="100%" />
+
+<br/><br/>
+
+<img src="assets/media/airsign-hero-banner.gif" alt="AirSign 2.0 — Animated Shutter Frame Showcase" width="820" />
 
 <br/><br/>
 
@@ -162,10 +166,10 @@ python -m venv .venv
      ═══════════════════════════════════════════════════════════════════════════ -->
 <div align="center">
 
-**AirSign** — Offline AI Webcam Privacy Shield for Windows  
-Latest Recommended Release: **[v2.0.0](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v2.0.0)** · Legacy Release: **[v1.0.0](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v1.0.0)**
+<img src="assets/brand/airsign-readme-footer.svg" alt="AirSign Footer" width="100%" />
 
-Made with Python, OpenCV, MediaPipe Tasks (CPU), PySide6 & Win32 APIs · Copyright © 2026 AirSign  
-[⬆ Back to Top](#top)
+<br/><br/>
+
+**[⭐ Download Latest Recommended Release (v2.0.0)](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v2.0.0)** · **[Legacy Release (v1.0.0)](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v1.0.0)** · **[⬆ Back to Top](#top)**
 
 </div>
