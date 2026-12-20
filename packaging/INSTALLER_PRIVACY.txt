@@ -1,0 +1,26 @@
+AirSign — Privacy & Permissions Summary
+=======================================
+
+Thank you for installing AirSign (Webcam Gaze & Gesture Anti-Shoulder-Surfing Shield).
+
+1. 100% OFFLINE & LOCAL PROCESSING
+   All computer vision (MediaPipe CPU models) runs strictly on your own PC.
+   AirSign opens ZERO outbound network connections and sends ZERO telemetry.
+
+2. ZERO VIDEO / IMAGE STORAGE
+   Webcam frames exist strictly in volatile RAM and are immediately discarded
+   after processing. AirSign never records, saves, or uploads photos or video.
+
+3. NO BIOMETRIC ENROLLMENT OR KEYLOGGING
+   Primary-user tracking uses temporary spatial position/size geometry only.
+   Global hotkeys use Windows RegisterHotKey (never global keystroke hooks).
+
+4. PERMISSIONS USED
+   - Camera: Local real-time detection of faces, head pose, and open-palm gesture.
+   - Standard User Rights Only: Installs per-user with no Administrator elevation.
+   - Optional Startup Entry: Only added if you explicitly check the startup option.
+
+5. UNINSTALL & DATA PRESERVATION
+   You can uninstall cleanly via Windows Settings -> Apps -> AirSign.
+   During uninstall you are asked whether to keep or remove your local settings
+   and activity history stored in %LOCALAPPDATA%\AirSign\.

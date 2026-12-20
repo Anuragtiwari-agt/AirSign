@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">AirSign redesign R2 — Shutter Frame</title>
+  <g id="symbol" fill="#111111">
+    <path d="M 76 28 H 184 A 14 14 0 0 1 184 56 H 76 A 20 20 0 0 0 56 76 V 184 A 14 14 0 0 1 28 184 V 76 A 48 48 0 0 1 76 28 Z"/>
+    <path d="M 228 107.8 V 180 A 48 48 0 0 1 180 228 H 107.8 A 14 14 0 0 1 97.9 204.1 L 204.1 97.9 A 14 14 0 0 1 228 107.8 Z"/>
+    <path d="M 112 86 A 26 26 0 1 1 112 138 A 26 26 0 1 1 112 86 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+# AirSign Phase 2 Vision Engine Runtime Dependencies
+# Note: mediapipe>=0.10.20,<0.11 pulls opencv-contrib-python and numpy automatically.
+# For Phase 3+ PySide6 packaging, confirm Qt plugin compatibility (or use headless cv2).
+mediapipe>=0.10.20,<0.11
+numpy>=1.26
+psutil>=5.9

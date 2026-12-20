@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Local runtime & secrets
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.bak
+*.tmp
+config.json
+
+# Downloaded MediaPipe binary models (fetched locally by scripts/download_models.py)
+assets/models/*.task
+assets/models/*.tflite
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">AirSign logo concept A — Aperture Ward</title>
+  <g id="symbol" fill="#111111">
+    <path d="M 31.4 91 A 130 130 0 0 1 224.6 91 A 17 17 0 0 1 199.3 113.8 A 96 96 0 0 0 56.7 113.8 A 17 17 0 0 1 31.4 91 Z"/>
+    <path d="M 224.6 165 A 130 130 0 0 1 31.4 165 A 17 17 0 0 1 56.7 142.2 A 96 96 0 0 0 199.3 142.2 A 17 17 0 0 1 224.6 165 Z"/>
+    <path d="M 128 100 A 28 28 0 1 1 128 156 A 28 28 0 1 1 128 100 Z"/>
+  </g>
+</svg>

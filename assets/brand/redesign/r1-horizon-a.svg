@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">AirSign redesign R1 — Horizon A</title>
+  <g id="symbol" fill="#111111">
+    <path d="M 108 38 H 148 L 199.3 148 H 157.3 L 128 85.1 L 98.7 148 H 56.7 Z"/>
+    <path d="M 45.5 172 H 87.5 L 66 218 H 24 Z"/>
+    <path d="M 168.5 172 H 210.5 L 232 218 H 190 Z"/>
+    <path d="M 128 140 A 20 20 0 1 1 128 180 A 20 20 0 1 1 128 140 Z"/>
+  </g>
+</svg>

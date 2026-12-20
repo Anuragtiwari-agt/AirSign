@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">AirSign logo concept A v2 — Shutter Gaze</title>
+  <g id="symbol" fill="#111111">
+    <path d="M 17.1 110 A 128 128 0 0 1 228.9 95.2 A 17 17 0 0 1 202.1 116.1 A 94 94 0 0 0 46.6 127 A 17 17 0 0 1 17.1 110 Z"/>
+    <path d="M 238.9 146 A 128 128 0 0 1 27.1 160.8 A 17 17 0 0 1 53.9 139.9 A 94 94 0 0 0 209.4 129 A 17 17 0 0 1 238.9 146 Z"/>
+    <path d="M 128 100 A 28 28 0 1 1 128 156 A 28 28 0 1 1 128 100 Z"/>
+  </g>
+</svg>
