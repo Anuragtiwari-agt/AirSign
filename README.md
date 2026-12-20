@@ -8,10 +8,6 @@
 
 <br/><br/>
 
-<img src="assets/media/airsign-hero-banner.gif" alt="AirSign 2.0 — Animated Shutter Frame Showcase" width="820" />
-
-<br/><br/>
-
 [![Latest Release](https://img.shields.io/badge/Latest%20Release-v2.0.0%20(Recommended)-36D99A?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v2.0.0)
 [![Legacy Release](https://img.shields.io/badge/Legacy-v1.0.0-657994?style=for-the-badge)](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v1.0.0)
 [![Inference](https://img.shields.io/badge/Inference-100%25%20Offline%20CPU-55C8FF?style=for-the-badge)](https://github.com/Anuragtiwari-agt/AirSign#-privacy--security-by-design)
