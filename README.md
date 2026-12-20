@@ -1,23 +1,19 @@
+<a id="top"></a>
 <!-- ═══════════════════════════════════════════════════════════════════════════
      HEADER
      ═══════════════════════════════════════════════════════════════════════════ -->
 <div align="center">
 
-<img src="assets/brand/png/airsign-lockup-dark-1024.png" alt="AirSign — Shutter Frame Brand Lockup" width="420" />
+<img src="assets/media/airsign-hero-banner.gif" alt="AirSign 2.0 — Animated Shutter Frame Hero Banner" width="820" />
 
-### AI-Powered Webcam Gaze, Gesture & Anti-Shoulder-Surfing Privacy Shield for Windows
+<br/><br/>
 
-[![Latest Release](https://img.shields.io/badge/Release-v2.0.0%20(Recommended)-36D99A?style=for-the-badge)](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v2.0.0)
-[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-55C8FF?style=for-the-badge)](https://github.com/Anuragtiwari-agt/AirSign/releases)
-[![Processing](https://img.shields.io/badge/Inference-100%25%20Offline%20CPU-17243A?style=for-the-badge)](#privacy--security-by-design)
-[![Tests](https://img.shields.io/badge/Tests-91%20Passed%20(82%25%20Cov)-36D99A?style=for-the-badge)](#verification--benchmarks)
+[![Latest Release](https://img.shields.io/badge/Latest%20Release-v2.0.0%20(Recommended)-36D99A?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v2.0.0)
+[![Legacy Release](https://img.shields.io/badge/Legacy-v1.0.0-657994?style=for-the-badge)](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v1.0.0)
+[![Inference](https://img.shields.io/badge/Inference-100%25%20Offline%20CPU-55C8FF?style=for-the-badge)](https://github.com/Anuragtiwari-agt/AirSign#-privacy--security-by-design)
+[![Tests](https://img.shields.io/badge/Tests-91%20Passed%20(82%25%20Cov)-36D99A?style=for-the-badge)](https://github.com/Anuragtiwari-agt/AirSign#-verification--benchmarks)
 
-[Explainer Video](#-project-explainer-video) ·
-[Releases (v2.0.0 Recommended)](#-releases--downloads) ·
-[Features](#-key-features) ·
-[Quick Start](#-quick-start) ·
-[Build from Source](#-building-from-source) ·
-[Documentation](#-documentation)
+**[🎬 Live Desktop App Demo](#-desktop-application-demo) · [📦 Downloads (v2.0.0 Recommended)](#-releases--downloads) · [✨ Features](#-key-features) · [🚀 Quick Start](#-quick-start) · [🛠️ Build](#-building-from-source) · [📚 Docs](#-documentation)**
 
 </div>
 
@@ -27,19 +23,30 @@
 
 ---
 
-## 🎬 Project Explainer Video
+## 🎬 Desktop Application Demo
 
-Watch the **AirSign 2.0 Architecture & Feature Walkthrough** (1280×720 HD MP4):
+Watch the **live AirSign 2.0 Windows Desktop Application** in action across Overview, animated Privacy Radar, 5-Gesture Studio, Protection Center, App Guard, Performance charts, and Privacy Self-Audit:
 
 <div align="center">
 
-[![Watch AirSign 2.0 Explainer Video](assets/media/airsign-explainer-preview.gif)](https://github.com/Anuragtiwari-agt/AirSign/raw/main/assets/media/airsign-explainer.mp4)
+[![AirSign 2.0 Live Desktop Application Demo](assets/media/airsign-explainer-preview.gif)](https://github.com/Anuragtiwari-agt/AirSign/raw/main/assets/media/airsign-explainer.mp4)
 
-**[▶ Watch / Download Full HD Explainer Video (`airsign-explainer.mp4`, 2.8 MB)](https://github.com/Anuragtiwari-agt/AirSign/raw/main/assets/media/airsign-explainer.mp4)** · **[View in Release Assets](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v2.0.0)**
+**[▶ Download / Play Full HD Desktop App Demo (`airsign-explainer.mp4`, 1.75 MB)](https://github.com/Anuragtiwari-agt/AirSign/raw/main/assets/media/airsign-explainer.mp4)** · **[View in `v2.0.0` Release](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v2.0.0)**
 
 </div>
 
-> *Video chapters: `00:00` Overview & Privacy Guarantee → `00:03` Local CPU Vision Pipeline → `00:06` Camera-Relative Privacy Radar → `00:09` 5 Touchless Hand Gestures → `00:12` Tiered Risk Engine (Levels 0–4) → `00:15` 13-View UI & Installer.*
+<details>
+<summary><b>📋 What's shown in the Desktop Demo (7 live scenes)</b></summary>
+
+1. **Overview Dashboard** — Live Risk Gauge (`0–100`), main protection toggle, mode pills, and 9 real-time KPI cards.
+2. **Privacy Radar** — Animated camera-relative FOV (`~70°`) tracking the calibrated primary user and incoming visitor (`ID#2`).
+3. **Gesture Studio** — Real-time activation dwell meter and 5 touchless gestures (`OPEN_PALM`, `TWO_FINGERS`, `THUMBS_UP`, `CLOSED_FIST`, `HAND_WAVE`).
+4. **Protection Center** — Levels `0–4` escalation, multi-monitor overlay, dimming, recovery countdown, and opt-in OS lock controls.
+5. **App Guard** — Per-application sensitivity rules (`KeePassXC` strict, `Zoom` excluded).
+6. **Performance** — Real rolling `CPU %`, `RAM MB`, `Inference ms`, and `FPS` telemetry charts.
+7. **Privacy Center** — Live self-audit confirming `3/3` SHA-256 models, `0` saved frames, and `0` outbound sockets.
+
+</details>
 
 ---
 
@@ -159,6 +166,6 @@ python -m venv .venv
 Latest Recommended Release: **[v2.0.0](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v2.0.0)** · Legacy Release: **[v1.0.0](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v1.0.0)**
 
 Made with Python, OpenCV, MediaPipe Tasks (CPU), PySide6 & Win32 APIs · Copyright © 2026 AirSign  
-[⬆ Back to Top](#airsign--shutter-frame-brand-lockup)
+[⬆ Back to Top](#top)
 
 </div>
