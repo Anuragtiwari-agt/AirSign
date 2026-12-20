@@ -1,57 +1,164 @@
-# AirSign — Webcam Gaze & Gesture Anti-Shoulder-Surfing Shield
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     HEADER
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<div align="center">
 
-**Version:** `1.0.0` · **Platform:** Windows 10 (22H2+) / Windows 11 (x64) · **Mode:** 100% Offline, CPU-Only
+<img src="assets/brand/png/airsign-lockup-dark-1024.png" alt="AirSign — Shutter Frame Brand Lockup" width="420" />
 
-AirSign is a privacy-focused Windows desktop security application that protects sensitive on-screen content from shoulder surfing and unattended-device exposure using local webcam computer vision (MediaPipe Tasks CPU) and a Windows 11–inspired dark glassmorphism interface.
+### AI-Powered Webcam Gaze, Gesture & Anti-Shoulder-Surfing Privacy Shield for Windows
+
+[![Latest Release](https://img.shields.io/badge/Release-v2.0.0%20(Recommended)-36D99A?style=for-the-badge)](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v2.0.0)
+[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-55C8FF?style=for-the-badge)](https://github.com/Anuragtiwari-agt/AirSign/releases)
+[![Processing](https://img.shields.io/badge/Inference-100%25%20Offline%20CPU-17243A?style=for-the-badge)](#privacy--security-by-design)
+[![Tests](https://img.shields.io/badge/Tests-91%20Passed%20(82%25%20Cov)-36D99A?style=for-the-badge)](#verification--benchmarks)
+
+[Explainer Video](#-project-explainer-video) ·
+[Releases (v2.0.0 Recommended)](#-releases--downloads) ·
+[Features](#-key-features) ·
+[Quick Start](#-quick-start) ·
+[Build from Source](#-building-from-source) ·
+[Documentation](#-documentation)
+
+</div>
 
 ---
 
-## Key Features
-- **Extra-Person Detection:** Flags an additional viewer entering the webcam's field of view with size gating and persistence debounce.
-- **Absence Auto-Shield:** Protects the screen automatically if you step away beyond a configurable grace period (works both uncalibrated and calibrated).
-- **Head-Pose & Gaze Estimation:** Classifies coarse screen attention (`LOOKING_AT_SCREEN`, `LEFT`, `RIGHT`, `UP`, `DOWN`, `FACE_NOT_VISIBLE`, `UNCERTAIN`) using MediaPipe Face Landmarker + EAR blink grace + optional iris offset.
-- **Open-Palm Gesture Shield:** Hold an upright open palm to trigger instant privacy protection (configurable sensitivity, dwell time, and cooldown).
-- **Calibration-Driven Primary User Tracking:** Anchors to your calibrated position, scale, head pose, and eye baseline — never blindly assuming the largest face is you.
-- **Multi-Monitor Protection Engine:** Borderless fullscreen frosted navy privacy overlay, overlay-based screen dimming, opt-in Windows workstation locking (`LockWorkStation`), and foreground app policy rules.
-- **Emergency Controls & System Tray:** Global Win32 hotkeys (`RegisterHotKey`), live tray state icon, minimize-to-tray operation, and automatic webcam pause on Windows lock (`Win + L`).
-- **100% Offline Privacy by Design:** Zero network connections, zero telemetry, zero webcam image/video storage, and SHA-256 verified local `.task`/`.tflite` models.
+**AirSign** is a **100% offline, CPU-only Windows desktop privacy shield** that uses local webcam computer vision (MediaPipe Tasks + OpenCV) and a Windows 11–inspired dark glassmorphism interface (PySide6) to detect potential shoulder-surfing, track user attention, recognize touchless hand gestures, and trigger configurable screen protection—without saving a single frame or making any outbound network requests.
 
 ---
 
-## Quick Start (Windows Installer)
-1. Run **`AirSign-Setup-1.0.0.exe`** (no Administrator rights required; installs to `%LOCALAPPDATA%\Programs\AirSign`).
-2. Review the Privacy & Permissions summary and choose optional Desktop shortcut / Launch-at-Sign-in tasks.
-3. Launch **AirSign** from the Start Menu or Desktop.
-4. *(Recommended)* Open **Live Monitor** and click **Calibrate Primary User** once while looking at the center of your screen.
+## 🎬 Project Explainer Video
 
-## Default Global Hotkeys
+Watch the **AirSign 2.0 Architecture & Feature Walkthrough** (1280×720 HD MP4):
+
+<div align="center">
+
+[![Watch AirSign 2.0 Explainer Video](assets/media/airsign-explainer-preview.gif)](https://github.com/Anuragtiwari-agt/AirSign/raw/main/assets/media/airsign-explainer.mp4)
+
+**[▶ Watch / Download Full HD Explainer Video (`airsign-explainer.mp4`, 2.8 MB)](https://github.com/Anuragtiwari-agt/AirSign/raw/main/assets/media/airsign-explainer.mp4)** · **[View in Release Assets](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v2.0.0)**
+
+</div>
+
+> *Video chapters: `00:00` Overview & Privacy Guarantee → `00:03` Local CPU Vision Pipeline → `00:06` Camera-Relative Privacy Radar → `00:09` 5 Touchless Hand Gestures → `00:12` Tiered Risk Engine (Levels 0–4) → `00:15` 13-View UI & Installer.*
+
+---
+
+## 📦 Releases & Downloads
+
+> **Latest at Top:** Always install **`v2.0.0` (Recommended)** for the complete 13-view UI, 5 hand gestures, Privacy Radar, App Guard, Smart Automation, and First-Run Setup Wizard.
+
+| Version | Status | Installer | Size | Key Highlights |
+| :--- | :--- | :--- | :--- | :--- |
+| **[v2.0.0](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v2.0.0)** | **⭐ Latest · Recommended** | [`AirSign-Setup-2.0.0.exe`](https://github.com/Anuragtiwari-agt/AirSign/releases/download/v2.0.0/AirSign-Setup-2.0.0.exe) | `123.79 MB` | 13-view Fluent UI, Privacy Radar, **5 hand gestures**, `0–100` Risk Engine (Levels `0–4`), Quick Shield, App Guard, 5 Automation modes + schedules, blink/closure & camera freeze monitor, 10-step First-Run Wizard |
+| **[v1.0.0](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v1.0.0)** | Legacy MVP | [`AirSign-Setup-1.0.0.exe`](https://github.com/Anuragtiwari-agt/AirSign/releases/download/v1.0.0/AirSign-Setup-1.0.0.exe) | `123.69 MB` | Initial offline CPU MVP: extra-face & absence shield, coarse gaze, open-palm gesture, 8-view UI, overlay/dim/lock, system tray |
+
+### ⭐ v2.0.0 (Recommended — Latest)
+- **Installer SHA-256:** `5ADB7CBB9127C46C6FBD902F58745B6E0887AABF077B3BC604C2FCB72F12048F`
+- **Release Notes:** [docs/v2/release/RELEASE_NOTES.md](docs/v2/release/RELEASE_NOTES.md) · [docs/v2/release/CHANGELOG.md](docs/v2/release/CHANGELOG.md)
+- **Includes:** Standalone PyInstaller bundle (`2.0.0.0`), Inno Setup per-user installer (Desktop & Start Menu shortcuts, optional HKCU startup, config-preservation prompt on uninstall), and 10-step First-Run Setup Wizard.
+
+### v1.0.0 (Initial MVP)
+- **Release Notes:** [RELEASE_NOTES.md](RELEASE_NOTES.md) · [CHANGELOG.md](CHANGELOG.md)
+- **Includes:** Core offline MediaPipe CPU pipeline, Shutter Frame brand identity, Phase 3 protection FSM, and 8-view PySide6 desktop interface.
+
+---
+
+## ✨ Key Features
+
+### 1. Local CPU Computer Vision Engine
+- **Multi-Face & Persistent Tracking:** Calibration-anchored primary user tracking (never assumes the largest face is you) with persistent ephemeral secondary visitor IDs, `ENTER`/`EXIT` events, and coarse observer orientation estimation.
+- **Attention, Blink & Eye Closure:** Coarse head-pose + iris offset classification (`LOOKING_AT_SCREEN`, `LEFT`, `RIGHT`, `UP`, `DOWN`, `FACE_NOT_VISIBLE`, `UNCERTAIN`), EAR hysteresis blink counter/BPM, and sustained closure detection.
+- **5 Touchless Hand Gestures:** `OPEN_PALM`, `TWO_FINGERS`, `THUMBS_UP`, `CLOSED_FIST`, and `HAND_WAVE` with dwell validation, dropout grace, and per-gesture cooldowns.
+- **Environment Health Monitor:** Temporal obstruction warning, MAD-based camera-freeze detection, and lighting quality scoring.
+
+### 2. Intelligent Risk Engine & Protection (Levels 0–4)
+- **Correlated-Signal De-duplication:** Prevents double-counting observer orientation without an extra face or `looking_away` when the primary face is missing; routes disconnected/frozen cameras to `is_degraded_camera` instead of false alerts.
+- **5 Escalation Tiers (`0–100` heuristic score):** `LEVEL 0 Monitoring` (`0–24`) → `LEVEL 1 Warning` (`25–49`) → `LEVEL 2 Dimming` (`50–74`) → `LEVEL 3 Privacy Shield` (`75–100`) → `LEVEL 4 Emergency` (Windows `LockWorkStation()`, **explicit opt-in only**).
+- **Enhanced Multi-Monitor Overlay & Quick Shield:** Animated fade-in, live recovery countdown bar, dynamic display-change sync, `emergency_dismiss()`, and draggable floating Quick Shield pill.
+
+### 3. App Guard, Smart Automation & 13-View Fluent UI
+- **App Guard:** Per-application sensitivity multipliers and meeting exclusions (`zoom.exe`, `teams.exe`, `keepassxc.exe`, `1password.exe`) without terminating or modifying third-party processes.
+- **Automation Modes:** **Work**, **Strict**, **Meeting**, **Presentation**, **Maximum Privacy**, plus Custom profiles, weekday/overnight schedules, and idle protection (`GetLastInputInfo`).
+- **13 Navigation Views:** Overview · Live Monitor · Privacy Radar · Detection Engine · Protection Center · App Guard · Gesture Studio · Automation · Activity Center · Performance · Privacy Center (live self-audit) · Settings · About.
+
+---
+
+## 🚀 Quick Start
+
+1. Download and run **[`AirSign-Setup-2.0.0.exe`](https://github.com/Anuragtiwari-agt/AirSign/releases/download/v2.0.0/AirSign-Setup-2.0.0.exe)** (per-user install to `%LOCALAPPDATA%\Programs\AirSign` — no Administrator privileges required).
+2. Complete the **10-step First-Run Wizard** (Privacy overview, camera check, calibration, sensitivity, hotkeys, and initial shield test).
+3. Toggle **Protection ON** from **Overview** or use the System Tray / **Quick Shield**.
+
+### Default Global Hotkeys
 | Shortcut | Action |
-| --- | --- |
-| `Ctrl + Alt + Shift + P` | Panic Privacy Overlay (manual latch) |
-| `Ctrl + Alt + Shift + D` | Recover / Dismiss Shield |
+| :--- | :--- |
+| `Ctrl + Alt + Shift + P` | Instant Privacy Shield (manual latch) |
+| `Ctrl + Alt + Shift + D` | Recover / Dismiss Screen |
 | `Ctrl + Alt + Shift + L` | Manual Windows Workstation Lock |
 | `Ctrl + Alt + Shift + S` | Pause / Resume Monitoring |
 
 ---
 
-## Building from Source
+## 🔒 Privacy & Security by Design
+
+- **Zero Frame Storage:** Webcam frames exist only in volatile RAM; `0` image/video files are ever saved.
+- **Zero Cloud / Zero Network Traffic:** `0` outbound remote sockets; all MediaPipe `.tflite`/`.task` models run locally on CPU and are SHA-256 verified at load.
+- **No Keystroke Hooks or Input Blocking:** Uses documented `user32.RegisterHotKey` (never `WH_KEYBOARD_LL` or `BlockInput()`).
+- **Honest Platform Boundaries:** Cannot draw over Windows Secure Desktop surfaces (UAC prompts, Lock Screen, `Ctrl+Alt+Del`) or exclusive-fullscreen DirectX/Vulkan/DRM surfaces; gaze and observer orientation are coarse camera estimates, not proof of screen reading.
+
+---
+
+## 📊 Verification & Benchmarks
+
+Measured on Windows 11 x64 (12 logical CPUs, 15.68 GB RAM, `HP Wide Vision HD Camera`):
+- **Lint (`ruff check`):** `All checks passed!`
+- **Automated Suite (`pytest --cov=airsign`):** **`91 passed`** (`82%` overall statement coverage across 10,138 statements) + First-Run Wizard integration test
+- **UI Startup & Navigation:** **`746.4 ms`** cold start, **`0.0%`** idle CPU, **`30.93 ms`** avg page switch, **`35.8 µs`** p50 risk evaluation
+- **CPU Vision (`640×480 @ 15 FPS`, worst-case all 3 models):** **`23.98 ms`** p50 latency, **`268.1 MB`** RAM, **`22.5 FPS`** single-thread throughput
+
+---
+
+## 🛠️ Building from Source
+
 ```powershell
+# 1. Create virtual environment & install dependencies
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -e ".[dev,ui]"
+
+# 2. Download SHA-256 verified offline MediaPipe models
 .\.venv\Scripts\python.exe scripts\download_models.py
+
+# 3. Run linter and full test suite
+.\.venv\Scripts\python.exe -m ruff check src tests demos scripts launch_airsign_v2.py
 .\.venv\Scripts\python.exe -m pytest -v
-.\scripts\build_windows.ps1
-```
-To compile the Windows installer (requires Inno Setup 6):
-```powershell
-& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" packaging\installer.iss
+
+# 4. Launch AirSign 2.0 from source
+.\.venv\Scripts\python.exe launch_airsign_v2.py
+
+# 5. Build standalone EXE & Inno Setup 2.0.0 installer
+.\.venv\Scripts\pyinstaller.exe --clean --noconfirm packaging\airsign_v2.spec
+& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" packaging\installer_v2.iss
 ```
 
 ---
 
-## Documentation
-- [USER_GUIDE.md](USER_GUIDE.md) — Setup, calibration, protection settings & troubleshooting
-- [PRIVACY_POLICY.md](PRIVACY_POLICY.md) — Offline guarantees, data stored locally, permissions
-- [CHANGELOG.md](CHANGELOG.md) — Release history
-- [RELEASE_NOTES.md](RELEASE_NOTES.md) — `v1.0.0` highlights, verification & known limits
-- Architecture & QA docs: `PROJECT_REQUIREMENTS.md`, `SYSTEM_ARCHITECTURE.md`, `TECHNICAL_DESIGN.md`, `TEST_REPORT.md`, `BUG_REPORT.md`, `PERFORMANCE_REPORT.md`, `SECURITY_AUDIT.md`, `TEST_COVERAGE_REPORT.md`
+## 📚 Documentation
+
+- **AirSign 2.0 Release Docs:** [README](docs/v2/release/README.md) · [User Guide](docs/v2/release/USER_GUIDE.md) · [Installation Guide](docs/v2/release/INSTALLATION_GUIDE.md) · [Privacy Policy](docs/v2/release/PRIVACY_POLICY.md) · [Troubleshooting](docs/v2/release/TROUBLESHOOTING.md) · [Changelog](docs/v2/release/CHANGELOG.md) · [Release Notes](docs/v2/release/RELEASE_NOTES.md)
+- **AirSign 2.0 QA Reports (`docs/v2/qa/`):** [Test Report](docs/v2/qa/TEST_REPORT.md) · [Performance Report](docs/v2/qa/PERFORMANCE_REPORT.md) · [Security Audit](docs/v2/qa/SECURITY_AUDIT.md) · [False-Positive Report](docs/v2/qa/FALSE_POSITIVE_REPORT.md) · [Detection Accuracy](docs/v2/qa/DETECTION_ACCURACY_REPORT.md) · [Bug Report](docs/v2/qa/BUG_REPORT.md) · [Release Readiness](docs/v2/qa/RELEASE_READINESS.md)
+- **AirSign 2.0 Architecture (`docs/v2/`):** 16 design & specification documents
+
+---
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     FOOTER
+     ═══════════════════════════════════════════════════════════════════════════ -->
+<div align="center">
+
+**AirSign** — Offline AI Webcam Privacy Shield for Windows  
+Latest Recommended Release: **[v2.0.0](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v2.0.0)** · Legacy Release: **[v1.0.0](https://github.com/Anuragtiwari-agt/AirSign/releases/tag/v1.0.0)**
+
+Made with Python, OpenCV, MediaPipe Tasks (CPU), PySide6 & Win32 APIs · Copyright © 2026 AirSign  
+[⬆ Back to Top](#airsign--shutter-frame-brand-lockup)
+
+</div>
